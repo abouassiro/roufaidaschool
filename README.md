@@ -4,7 +4,7 @@ roufaidaschool is a multilingual school management platform designed for support
 
 ## Live demo
 
-Demo URL: https://rifaidasaleh.com/demo
+Demo URL: https://roufaidainsalah.com/demo
 
 Demo credentials:
 
@@ -67,7 +67,7 @@ This repository contains a public, sanitized version of the project code for rev
 
 ## Testing instructions for judges
 
-1. Open https://rifaidasaleh.com/demo
+1. Demo URL: https://roufaidainsalah.com/demo
 2. Choose a device layout.
 3. Log in with `demo` / `demo`.
 4. Explore Dashboard, Students, Teachers, Groups, Attendance, Payments, Schedules, Cards, Reports, and Communication.
